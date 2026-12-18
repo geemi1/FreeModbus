@@ -32,7 +32,7 @@
 #include "string.h"
 
 /* ----------------------- Platform includes --------------------------------*/
-#include "port.h"
+#include "mb_port.h"
 
 /* ----------------------- Modbus includes ----------------------------------*/
 #include "mb.h"
